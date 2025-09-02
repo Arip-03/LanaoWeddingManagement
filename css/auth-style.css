@@ -1,0 +1,109 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", sans-serif;
+}
+
+body {
+  background: url("../images/background.png");
+  background-size: cover;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.auth-wrapper {
+  display: flex;
+  width: 850px;
+  border-radius: 15px;
+  box-shadow: 0 0 30px rgba(0, 0, 0, 0.3);
+  overflow: hidden;
+  backdrop-filter: blur(4px);
+  background-color: rgba(255, 255, 255, 0.95);
+}
+
+.left-panel {
+  width: 40%;
+  background: rgba(0, 0, 0, 0.7);
+  color: white;
+  text-align: center;
+  padding: 60px 20px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.left-panel img {
+  width: 100px;
+  margin-bottom: 20px;
+}
+
+.left-panel h2 {
+  font-size: 20px;
+  margin-bottom: 10px;
+}
+
+.left-panel p {
+  color: yellow;
+  font-weight: bold;
+  font-size: 14px;
+}
+
+.right-panel {
+  width: 60%;
+  padding: 50px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.right-panel h3 {
+  color: #33333381;
+  font-size: 22px;
+  margin-bottom: 10px;
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+}
+
+.form-group {
+  margin-top: 15px;
+  position: relative;
+}
+
+.form-group input,
+.form-group select {
+  width: 100%;
+  padding: 12px 40px;
+  border-radius: 30px;
+  border: 1px solid #ccc;
+  font-size: 14px;
+}
+
+.form-group i {
+  position: absolute;
+  top: 12px;
+  left: 15px;
+  color: #999;
+}
+
+.right-panel button {
+  margin-top: 25px;
+  padding: 12px;
+  background-color: #d988a1;
+  color: white;
+  border: none;
+  border-radius: 30px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.right-panel button:hover {
+  background-color: #c26d8b;
+}

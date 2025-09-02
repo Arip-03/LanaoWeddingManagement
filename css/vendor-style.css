@@ -1,0 +1,141 @@
+body {
+  font-family: "Segoe UI", sans-serif;
+  background: url("../images/background.png") no-repeat center center fixed;
+  background-size: cover;
+  margin: 0;
+  padding: 40px;
+}
+
+.container {
+  max-width: 1150px;
+  margin: auto;
+  background: rgba(255, 255, 255, 0.08);
+  backdrop-filter: blur(12px);
+  border-radius: 20px;
+  padding: 40px;
+  box-shadow: 0 0 40px rgba(0, 0, 0, 0.2);
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logout-btn {
+  padding: 10px 20px;
+  border: none;
+  background-color: crimson;
+  color: white;
+  border-radius: 25px;
+  cursor: pointer;
+}
+
+.section-title {
+  color: #fff;
+  margin: 20px 0;
+  font-size: 24px;
+}
+
+.booking-card {
+  background-color: rgba(255, 255, 255, 0.95);
+  border-radius: 15px;
+  padding: 25px;
+  margin-bottom: 30px;
+  border-left: 6px solid #8b005d;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+}
+
+.booking-card h3 {
+  margin-bottom: 10px;
+  color: #222;
+}
+
+.booking-card p {
+  margin: 4px 0;
+  color: #444;
+}
+
+.booking-card form {
+  margin-top: 10px;
+}
+
+.booking-card select,
+.booking-card input[type="file"] {
+  margin: 10px 0;
+  padding: 8px;
+  border-radius: 10px;
+  border: 1px solid #ccc;
+}
+
+.action-btn {
+  background-color: #8b005d;
+  color: white;
+  border: none;
+  border-radius: 20px;
+  padding: 10px 20px;
+  cursor: pointer;
+  margin-left: 10px;
+}
+
+.action-btn:hover {
+  background-color: #65003f;
+}
+
+.confirmation-preview img {
+  width: 250px;
+  border-radius: 10px;
+  margin-top: 10px;
+}
+
+.log-box {
+  margin-top: 15px;
+  background-color: #f1f1f1;
+  padding: 15px;
+  border-radius: 12px;
+}
+
+.log-box ul {
+  list-style: none;
+  padding-left: 0;
+  color: #222;
+}
+
+.log-box li {
+  margin-bottom: 10px;
+}
+
+.no-data {
+  color: white;
+  text-align: center;
+  font-size: 18px;
+}
+@media (max-width: 768px) {
+  .navbar {
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 20px;
+  }
+
+  .navbar-right {
+    margin-top: 10px;
+  }
+
+  .hero h1 {
+    font-size: 36px;
+  }
+
+  .btn {
+    padding: 10px 20px;
+  }
+}
+.navbar-right a {
+  margin-left: 30px;
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.navbar-right a:hover {
+  text-decoration: underline;
+}

@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Register | Choose Role</title>
+    <link rel="stylesheet" href="css/auth-style.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+    <style>
+      body {
+        background: url("./images/background.png");
+        background-size: cover;
+        height: 100vh;
+        font-family: "Segoe UI", sans-serif;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+      }
+
+      .auth-wrapper {
+        display: flex;
+        width: 850px;
+        border-radius: 15px;
+        box-shadow: 0 0 30px rgba(0, 0, 0, 0.3);
+        overflow: hidden;
+        backdrop-filter: blur(4px);
+        background-color: rgba(255, 255, 255, 0.95);
+      }
+
+      .left-panel {
+        width: 40%;
+        background: rgba(0, 0, 0, 0.7);
+        color: white;
+        text-align: center;
+        padding: 60px 20px;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+      }
+
+      .left-panel img {
+        width: 100px;
+        margin-bottom: 20px;
+      }
+
+      .left-panel h2 {
+        font-size: 20px;
+        margin-bottom: 10px;
+      }
+
+      .left-panel p {
+        color: yellow;
+        font-weight: bold;
+        font-size: 14px;
+      }
+
+      .right-panel {
+        width: 60%;
+        padding: 60px 40px;
+        text-align: center;
+      }
+
+      .right-panel h3 {
+        color: #333;
+        font-size: 24px;
+        margin-bottom: 30px;
+      }
+
+      .role-btn {
+        display: block;
+        width: 100%;
+        padding: 15px;
+        margin: 12px 0;
+        background-color: #d988a1;
+        color: white;
+        font-weight: bold;
+        border: none;
+        border-radius: 30px;
+        cursor: pointer;
+        transition: 0.3s ease;
+        text-decoration: none;
+      }
+
+      .role-btn:hover {
+        background-color: #c26d8b;
+      }
+
+      .footer-text {
+        margin-top: 20px;
+        font-size: 14px;
+      }
+
+      .footer-text a {
+        color: #8b005d;
+        text-decoration: none;
+        font-weight: bold;
+      }
+
+      .footer-text a:hover {
+        text-decoration: underline;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="auth-wrapper">
+      <div class="left-panel">
+        <img src="./images/logo.png" alt="Logo" />
+        <h2>Lanao Wedding Management</h2>
+        <p>Planning and Management</p>
+      </div>
+      <div class="right-panel">
+        <h3>Select Your Role to Register</h3>
+        <a href="auth/register_client.php" class="role-btn"
+          >👤 Sign Up as Client</a
+        >
+        <a href="auth/register_vendor.php" class="role-btn"
+          >🧑‍🍳 Sign Up as Vendor</a
+        >
+        <a href="auth/register_admin.php" class="role-btn"
+          >🛡️ Sign Up as Admin</a
+        >
+        <p class="footer-text">
+          Already have an account? <a href="login.html">Login here</a>
+        </p>
+      </div>
+    </div>
+  </body>
+</html>
